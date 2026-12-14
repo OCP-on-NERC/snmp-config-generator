@@ -1,3 +1,3 @@
-FROM quay.io/prometheus/snmp-generator:v0.28.0
+FROM quay.io/prometheus/snmp-generator:v0.31.0
 
 COPY ./mibs /mibs/
