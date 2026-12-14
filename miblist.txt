@@ -77,6 +77,8 @@ src/librenms/mibs/dell/IDRAC-MIB-SMIv2
 src/librenms/mibs/dell/MIB-Dell-10892
 src/librenms/mibs/dell/SanAppliance-MIB
 src/librenms/mibs/dell/StorageManagement-MIB
+src/librenms/mibs/lenovo/LENOVO-SMI-MIB
+src/librenms/mibs/lenovo/LENOVO-XCC-MIB
 src/librenms/mibs/DIFFSERV-DSCP-TC
 src/librenms/mibs/DIFFSERV-MIB
 src/librenms/mibs/DISMAN-EVENT-MIB
